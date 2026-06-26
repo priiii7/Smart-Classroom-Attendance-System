@@ -1,0 +1,7 @@
+venv/
+__pycache__/
+*.pyc
+attendance.csv
+emotion_log.csv
+attendance/student_images/*
+!attendance/student_images/README.md
