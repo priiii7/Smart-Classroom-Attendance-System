@@ -179,27 +179,14 @@ streamlit run dashboard/app.py
 
 ## Team Members
 
-**Saniya Raj**
-
-B.Tech – Electronics and Communication Engineering with specialization in Data Science
-
-SRM Institute of Science and Technology
-
-GitHub: https://github.com/SaniyaRaj
-
-**Aditri Rathore**
-
-B.Tech – Electronics and Communication Engineering with specialization in Data Science
-
-SRM Institute of Science and Technology
-
-https://github.com/Aditri-R
 
 **Priya Kumari**
 
 B.Tech – Electronics and Communication Engineering with specialization in Data Science
 
 SRM Institute of Science and Technology
+
+GitHub: https://github.com/priiii7
 
 ---
 
